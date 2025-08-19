@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Vaarush Technologies</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta name="author" content="vaarush technologies">
+    <meta name="description" content="website">
+    <meta name="keywords" content="vaarush, vaarushtechnologies, vaarush technologies , placements, software company">
+
+    <!-- Favicon -->
+    <link href="img/lg.png" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <style>
+       
+       .social-box {
+    display: inline-flex;
+    align-items: center;
+    padding: 10px;
+    border-radius: 10px;
+  
+    color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+.social-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 10px rgba(0, 0, 0, 0.15);
+    color: white;
+}
+
+.social-text {
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.social-text:hover{
+    color: white;
+}
+
+
+
+/* Specific background colors for each social media platform */
+.social-box[href*="wa.me"] {
+    background-color: #25d365ea; /* WhatsApp Green */
+} 
+
+.social-box[href*="instagram"] {
+    background-color: #fd5849e9;
+}
+
+.social-box[href*="linkedin"] {
+    background-color: #0076b5e6; /* LinkedIn Blue */
+}
+
+.social-box[href*="youtube"] {
+    background-color: #ff0000ea; /* YouTube Red */
+}
+
+.social-box[href*="mailto"] {
+    background-color: #d46238e0; /* Gmail Red */
+}
+
+.social-box[href*="maps"] {
+    background-color: #4286f4e4; /* Google Maps Blue */
+}
+
+.social-box[href*="tel"] {
+    background-color: #00b3ffdb; /* Google Maps Blue */
+}
+
+
+.social-box[id*="web"] {
+    background-color: #000000e4; /* Google Maps Blue */
+}
+
+
+
+
+.social-icons img {
+    width: 40px;
+    height: 40px;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .social-box {
+        padding: 8px;
+        border-radius: 8px;
+    }
+
+    .social-icons img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .social-text {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .social-box {
+        padding: 6px;
+        border-radius: 6px;
+    }
+
+    .social-icons img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .social-text {
+        font-size: 12px;
+    }
+}
+
+    </style>
+</head>
+
+
+<body class="bg">
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner"></div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-dark px-5 d-none d-lg-block">
+        <div class="row gx-0">
+            <div class="col-lg-8 text-center text-lg-start mb-2 mb-lg-0">
+                <div class="d-inline-flex align-items-center" style="height: 45px;">
+                  
+                    <small class="me-3 text-light"><i class="fa fa-phone-alt me-2"></i>+91 7799902141</small>
+                    <small class="text-light"><i class="fa fa-envelope-open me-2"></i>info@Vaarush.com</small>
+                </div>
+            </div>
+            <div class="col-lg-4 text-center text-lg-end">
+                <div class="d-inline-flex align-items-center" style="height: 45px;">
+                    <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href=""><i class="fab fa-twitter fw-normal"></i></a>
+                    <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href="https://www.linkedin.com/in/vaarush-technologies-official-95244a301/"><i class="fab fa-linkedin-in fw-normal"></i></a>
+                    <a class="btn btn-sm btn-outline-light btn-sm-square rounded-circle me-2" href="https://www.instagram.com/vaarushtechnologies/"><i class="fab fa-instagram fw-normal"></i></a>
+            
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+
+    <!-- Navbar Start -->
+    <div class="container-fluid position-relative p-0">
+        <nav class="navbar navbar-expand-lg navbar-dark px-5 py-3 py-lg-0">
+            <a href="index.html" class="navbar-brand p-0">
+                <h1 class="m-0"> <img class="w" src="img/lg.png" style="width: 70px;"  alt="Image"></i>VAARUSH <h4 class="th">TECHNOLOGIES</h4> </h1>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+                <span class="fa fa-bars"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarCollapse">
+                <div class="navbar-nav ms-auto py-0">
+                    <a href="index.html" class="nav-item nav-link">Home</a>
+                    <a href="#QuickLinks" class="nav-item nav-link active">About</a>
+                    <a href="employe.html" class="nav-item nav-link">Our Team</a>
+                    <a href="Projects.html" class="nav-item nav-link">Projects</a>
+                    <a href="service.html" class="nav-item nav-link">Services</a>
+                    <a href="testimonial.html" class="nav-item nav-link">Pricing</a>
+                    <a href="contact.html" class="nav-item nav-link">Contact</a>
+                </div>
+                
+            </div>
+        </nav>
+
+        <div class="container-fluid bg-primary py-5 bg-header" style="margin-bottom: 90px;">
+            <div class="row py-5">
+                <div class="col-12 pt-lg-5 mt-lg-5 text-center">
+                    <h1 class="display-4 text-white animated zoomIn">About Us</h1>
+                    <a href="" class="h5 text-white">Home</a>
+                    <i class="far fa-circle text-white px-2"></i>
+                    <a href="" class="h5 text-white">About</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Navbar End -->
+
+
+    <!-- Full Screen Search Start -->
+    <div class="modal fade" id="searchModal" tabindex="-1">
+        <div class="modal-dialog modal-fullscreen">
+            <div class="modal-content" style="background: rgba(9, 30, 62, .7);">
+                <div class="modal-header border-0">
+                    <button type="button" class="btn bg-white btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body d-flex align-items-center justify-content-center">
+                    <div class="input-group" style="max-width: 600px;">
+                        <input type="text" class="form-control bg-transparent border-primary p-3" placeholder="Type search keyword">
+                        <button class="btn btn-primary px-4"><i class="bi bi-search"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Full Screen Search End -->
+
+    
+
+    <section class="certifications text-center py-5">
+        <div class="container">
+            
+            <div class="row">
+                <div class="col-sm-6 col-md-3 certification my-3" >
+                    <img src="img\apsche.png" alt="APSCHE Certification" class="img-fluid" style="height: 90px;">
+                    <p>Andhra Pradesh State Council of Higher Education</p>
+                </div>
+                <div class="col-sm-6 col-md-3 certification my-3">
+                    <img src="img\AICTE-Logo-Design-removebg-preview.png"  style="height: 100px;" alt="AICTE Certification" class="img-fluid">
+                    <p>All India Council for Technical Education</p>
+                </div>
+                <div class="col-sm-6 col-md-3 certification my-3">
+                    <img src="img\national career service.png"  style="height: 100px;" alt="National Career Service Certification" class="img-fluid">
+                    <p>National Career Service</p>
+                </div>
+                <div class="col-sm-6 col-md-3 certification my-3">
+                    <img src="img\iso.png" alt="ISO Certification"  style="height: 100px;" class="img-fluid">
+                    <p>ISO 9001:2015 Certified</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Start -->
+    <div class="container-fluid py-5 wo fadeInUp" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-7">
+                    <div class="section-title position-relative pb-3 mb-3">
+                        <h5 class="fw-bold text-primary text-uppercase">About Us</h5>
+                        <h1 class="mb-0">The Best IT Solution With 12 Years of Experience</h1>
+                    </div>
+                    <p class="mb-3">Vaarush Technologies is a dynamic and innovative web development and digital marketing company dedicated to helping businesses thrive in the digital landscape. With a passion for creativity, cutting-edge technology, and marketing excellence, we specialize in crafting tailored solutions that empower our clients to achieve their online goals. </p>
+                    <p>Vaarush Technology is a dynamic collective of both youthful vigor and seasoned expertise, boasting a robust technical team with a flair for innovation. Specializing in tailored software and web solutions, we provide a diverse range of services to meet our clients' unique needs. Leveraging cutting-edge technologies such as Laravel, Angular, ReactJS, NodeJS, HTML, and CSS, we ensure that our solutions are always at the forefront of technological advancement.</p>
+                    <div class="row g-0 mb-3">
+                        <div class="col-sm-6 wow rach" data-wow-delay="0.2s">
+                            <h5 class="mb-3"><i class="fa fa-check text-primary me-3"></i>Award Winning</h5>
+                            <h5 class="mb-3"><i class="fa fa-check text-primary me-3"></i>Professional Staff</h5>
+                        </div>
+                        <div class="col-sm-6 wow rach" data-wow-delay="0.4s">
+                            <h5 class="mb-3"><i class="fa fa-check text-primary me-3"></i>24/7 Support</h5>
+                            <h5 class="mb-3"><i class="fa fa-check text-primary me-3"></i>Fair Prices</h5>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mb-4 wow fadeIn" data-wow-delay="0.6s">
+                        <div class="bg-primary d-flex align-items-center justify-content-center rounded" style="width: 60px; height: 60px;">
+                            <i class="fa fa-phone-alt text-white"></i>
+                        </div>
+                        <div class="ps-4 h">
+                            <h5 class="mb-2">Call to ask any question</h5>
+                            <h4 class=" mb-0">7799343436</h4>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary py-3 px-5 mt-3 wow zoomIn" data-wow-delay="0.9s">Contact Us</a>
+                </div>
+                <div class="col-lg-5" style="min-height: 500px;">
+                    <div class="position-relative h-100">
+                        <img class="position-absolute w-100 h-100 rounded wow zoomIn" data-wow-delay="0.9s" src="img/man.jpg" style="object-fit: cover;">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    
+    <!-- About End -->
+   
+    <div class="container " id="QuickLinks">
+        <br>
+        <h3 class="fw-bold text-primary text-uppercase">Quick Links</h3>
+        <h3 class="mb-0 text-dark">Connect with us instantly through our social media channels. Click on the icons to follow, message, or locate us. We're just a click away!</h3>
+        <br>
+        <div class="row social-icons g-4 m-3"  style="background-color: #EEF9FF; box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;">
+            <div class="col-md-4 col-sm-6 text-center  ">
+                <a href="https://wa.me/7799343436" target="_blank" title="WhatsApp" class="social-box">
+                    <img src="img/pjt/what.png" alt="WhatsApp" class="img-fluid">
+                    <span class="social-text" style="width: 80px;">WhatsApp</span>
+                </a>
+            </div>
+            <div class="col-md-4 col-sm-6 text-center ">
+                <a href="https://www.instagram.com/vaarushtechnologies/?hl=en" target="_blank" title="Instagram" class="social-box">
+                    <img src="img/pjt/inst.png" alt="Instagram" class="img-fluid">
+                    <span class="social-text" style="width: 80px;">Instagram</span>
+                </a>
+            </div>
+            <div class="col-md-4 col-sm-6 text-center ">
+                <a href="https://in.linkedin.com/in/vaarush-technologies-official-95244a301?original_referer=https%3A%2F%2Fwww.google.com%2F" target="_blank" title="LinkedIn" class="social-box">
+                    <img src="img/pjt/link.png" alt="LinkedIn" class="img-fluid">
+                    <span class="social-text" style="width: 80px;">LinkedIn</span>
+                </a>
+            </div>
+            <div class="col-md-4 col-sm-6 text-center ">
+                <a href="https://www.youtube.com/channel/UCFvaYndmazhDKYieoSOJw5Q" target="_blank" title="YouTube" class="social-box">
+                    <img src="img/pjt/you.png" alt="YouTube" class="img-fluid">
+                    <span class="social-text" style="width: 80px;">YouTube</span>
+                </a>
+            </div>
+            <div class="col-md-4 col-sm-6 text-center ">
+                <a href="mailto:hrvaarush@gmail.com" target="_blank" title="Email" class="social-box">
+                    <img src="img/pjt/ma.png" alt="Email" class="img-fluid">
+                    <span class="social-text" style="width: 80px;">Email</span>
+                </a>
+            </div>
+            <div class="col-md-4 col-sm-6 text-center">
+                <a href="https://maps.app.goo.gl/4gb1JovqBRjcw7RP8" target="_blank" title="Location" class="social-box">
+                    <img src="img/pjt/locat.png" alt="Location" class="img-fluid">
+                    <span class="social-text" style="width: 80px;">Location</span>
+                </a>
+            </div>
+            <div class="col-md-4 col-sm-6 text-center ">
+                <a href="https://www.vaarushtechnologies.com/" id="web" target="_blank" title="Website" class="social-box">
+                    <img src="img/pjt/browser.png" alt="Website" class="img-fluid">
+                    <span class="social-text" style="width: 80px;">Website</span>
+                </a>
+            </div>
+            <div class="col-md-4 col-sm-6 text-center mb-4">
+                    <a href="tel:+917799343436" target="_blank" title="Call Us" class="social-box">
+
+                    <img src="img/pjt/phone-call.png" alt="Call Us" class="img-fluid">
+                    <span class="social-text" style="width: 80px;">Call Us</span>
+                </a>
+            </div>
+        </div>
+    </div>
+    
+    
+    
+    
+<!-- Footer Start -->
+<div class="container-fluid bg-dark text-light mt-5  fadeInUp" data-wow-delay="0.1s">
+    <div class="container">
+        <div class="row gx-5">
+            
+            <div class="col-lg-12 col-md-6">
+                <div class="row gx-5">
+                    <div class="col-lg-4 col-md-12 pt-5 mb-5">
+                        <div class="section-title section-title-sm position-relative pb-3 mb-4">
+                            <h3 class="text-light mb-0">Get In Touch</h3>
+                        </div>
+                        <div class="d-flex mb-2">
+                            <i class="bi bi-geo-alt text-primary me-2"></i>
+                            <p class="mb-0">NH-16, Plot 9, Marikavalasa Rd, beside PMR Function Hall, Juntion, Visakhapatnam</p>
+                        </div>
+                        <div class="d-flex mb-2">
+                            <i class="bi bi-envelope-open text-primary me-2"></i>
+                            <p class="mb-0">info@Vaarush.com</p>
+                        </div>
+                        <div class="d-flex mb-2">
+                            <i class="bi bi-telephone text-primary me-2"></i>
+                            <p class="mb-0">+91 7799902140,<BR>+91 7799343436</p>
+                        </div>
+                        <div class="d-flex mt-4">
+                            <a class="btn btn-primary btn-square me-2" href="#"><i class="fab fa-twitter fw-normal"></i></a>
+                            
+                            <a class="btn btn-primary btn-square me-2"  href="https://www.linkedin.com/in/vaarush-technologies-official-95244a301/"><i class="fab fa-linkedin-in fw-normal"></i></a>
+                            <a class="btn btn-primary btn-square" href="https://www.instagram.com/vaarushtechnologies/"><i class="fab fa-instagram fw-normal"></i></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-5 col-md-6 footer-about">
+                        <div class="d-flex flex-column align-items-center justify-content-center text-center kq bg-primary p-4">
+                            <a href="index.html" class="navbar-brand">
+                                <h1 class="m-0 text-white"><i class="fa fa-user-tie me-2"></i>VAARUSH<BR> TECHNOLOGIES</h1>
+                            </a>
+                            <p class="mt-3 mb-4">“LETS START THE JOURNEY!! WHEN YOU HAVE A CLEAR VISION OF YOUR GOAL, ITS EASIER TO TAKE THE FIRST STEP TOWARD IT... "</p>
+                            
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-12 pt-0 pt-lg-5 mb-5">
+                        <div class="section-title section-title-sm position-relative pb-3 mb-4">
+                            <h3 class="text-light mb-0">Quick Links</h3>
+                        </div>
+                        <div class="link-animated d-flex flex-column justify-content-start">
+                            <a class="text-light mb-2" href="index.html"><i class="bi bi-arrow-right text-primary me-2"></i>Home</a>
+                            <a class="text-light mb-2" href="about.html"><i class="bi bi-arrow-right text-primary me-2"></i>About Us</a>
+                             <a class="text-light mb-2" href="employe.html"><i class="bi bi-arrow-right text-primary me-2"></i>Our Team</a>
+                                <a class="text-light mb-2" href="Projects.html"><i class="bi bi-arrow-right text-primary me-2"></i>Projects</a>
+                            <a class="text-light mb-2" href="service.html"><i class="bi bi-arrow-right text-primary me-2"></i>Our Services</a>
+                            <a class="text-light mb-2" href="testimonial.html"><i class="bi bi-arrow-right text-primary me-2"></i>Pricing</a>
+                            <a class="text-light" href="contact.html"><i class="bi bi-arrow-right text-primary me-2"></i>Contact Us</a>
+                        </div>
+                    </div>
+                   
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container-fluid text-white" style="background: #061429;">
+    <div class="container text-center">
+        <div class="row justify-content-start">
+           
+            <div class="col-lg-2 col-md-6">
+                <div class="d-flex align-items-center justify-content-center" style="height: 75px;">  	
+                    <a href="Privacy Policy.html" class="">Privacy Policy</a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-6">
+                <div class="d-flex align-items-center justify-content-center" style="height: 75px;">  	
+                    <a href="Disclaimer.html" class="">Disclaimer</a>
+                </div>
+            </div>
+            <div class="col-lg-2 col-md-6">
+                <div class="d-flex align-items-center justify-content-center text-white" style="height: 75px;">  	
+                    <a href="Terms and Conditions.html" class="">Terms and Conditions</a>
+                </div>
+            </div>
+            <div class="col-lg-4 col-md-6">
+                <div class="d-flex align-items-center justify-content-center" style="height: 75px;">
+                    <p class="mb-0" style="color: #068cda;">&copy; VAARUSH TECHNOLOGIES. All Rights Reserved.</p>
+
+                    
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</div>
+<!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    
+    <div class="footer-text ft">
+        <div class=""> 
+            
+                <a href="https://wa.me/7799343436">
+                    <img src="img/Whatsapp.png" alt="WhatsApp Chat" width="30" height="30">
+                </a>
+               
+              
+        </div>
+    </div>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.4/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.12.4/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyC3oA5Xgud0XdOv-VNVbmbeUoGVwF1PXk8",
+    authDomain: "vaarush-technologies.firebaseapp.com",
+    projectId: "vaarush-technologies",
+    storageBucket: "vaarush-technologies.appspot.com",
+    messagingSenderId: "154368037899",
+    appId: "1:154368037899:web:d476c13f9213538dd2630e",
+    measurementId: "G-KPECR0EQCE"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
